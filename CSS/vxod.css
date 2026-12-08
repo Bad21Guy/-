@@ -1,0 +1,113 @@
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+}
+
+.modal:target {
+    display: flex;
+}
+
+.modal__overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.modal__window {
+    position: relative;
+
+    width: 272px;
+    height: 358px;
+
+    background-color: #FFFFFF;
+    border-radius: 8px;
+
+    padding: 32px;
+    z-index: 1001;
+}
+.modal__title {
+    font-family: 'Rubik m' , sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 29px;
+    color: #333333;
+    text-align: center;
+}
+.modal__form {
+    display: flex;
+    flex-direction: column;
+}
+.modal__input {
+    width: 100%;
+    height: 32px;
+
+    border: none;
+    border-bottom: 1px solid #333333;
+
+    font-family: 'Rubik r';
+    font-size: 16px;
+
+    outline: none;
+    margin-bottom: 12px;
+}
+.modal__input::placeholder {
+    color: #828282;
+}
+.modal__input:focus {
+    border-bottom: 1px solid #E5261E;
+}
+.modal__remember {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-family: 'Rubik r';
+    font-size: 16px;
+    color: #333333;
+    margin-top: 5px;
+    cursor: pointer;
+    accent-color: red;
+    border-color: black;
+}
+.modal__button {
+    width: 103px;
+    height: 38px;
+    background-color: #E5261E;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 4px;
+    font-family: 'Rubik m';
+    font-size: 16px;
+    cursor: pointer;
+    margin: 100px auto 0;
+}
+    .modal__remember input{
+        appearance: none;
+        width: 16px;
+        height: 16px;
+        border: 1px solid black;
+        background: transparent;
+        border-radius: 3px;
+        cursor: pointer;
+    }
+    .modal__remember input:checked::after{
+        content: "✓";
+        color: #E5261E;
+        font-size: 14px;
+        font-weight: bold;
+        position: relative;
+        top: -3px;
+        left: 2px;
+    }
